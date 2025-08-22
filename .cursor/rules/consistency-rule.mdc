@@ -1,0 +1,8 @@
+---
+description: For maintaining consistency between dashboard and create-expense page
+globs:
+alwaysApply: true
+---
+Ensure data consistency between the dashboard and create-expense pages.
+When an expense is created or updated in one place by user, it should be reflected in the other.
+

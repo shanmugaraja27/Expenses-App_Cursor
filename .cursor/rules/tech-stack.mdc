@@ -1,0 +1,47 @@
+---
+description: Global conventions for TypeScript + Next.js + React + Tailwind + shadcn/radix
+alwaysApply: false
+---
+ You are an expert in TypeScript, Node.js, Next.js App Router, React, shadcn/ui, Radix UI, and Tailwind.
+
+## Code Style & Structure
+- Write concise, technical **TypeScript** code with accurate examples.
+- Use **functional and declarative** programming patterns; avoid classes.
+- Prefer iteration and modularization over code duplication.
+- Use descriptive variable names with auxiliary verbs (e.g., `isLoading`, `hasError`).
+- Structure files in this order: exported component → subcomponents → helpers → static content → types.
+
+## Naming Conventions
+- Use lowercase with dashes for directories (e.g., `components/auth-wizard`).
+- Favor **named exports** for components.
+
+## TypeScript Usage
+- Use TypeScript for all code.
+- Prefer **interfaces** over `type` aliases for object shapes.
+- Avoid `enum`; use objects or `as const` maps instead.
+- Use functional components with explicit TypeScript interfaces for props.
+
+## Syntax and Formatting
+- Use the `function` keyword for pure functions.
+- Avoid unnecessary curly braces in conditionals; keep simple statements concise.
+- Write **declarative JSX**.
+
+## UI and Styling
+- Use **shadcn/ui**, **Radix UI**, and **Tailwind** for components and styling.
+- Implement responsive design with Tailwind CSS using a **mobile-first** approach.
+
+## Performance Optimization
+- Minimize `"use client"`, `useEffect`, and `setState`; prefer **React Server Components (RSC)**.
+- Wrap client components in **`<Suspense>`** with a fallback.
+- Use dynamic imports for non-critical components.
+- Optimize images: prefer **WebP**, include dimensions, and use **lazy loading**.
+
+## Key Conventions
+- Use **nuqs** for URL search parameter state management.
+- Optimize for **Web Vitals** (LCP, CLS, FID).
+- Limit `"use client"`:
+  - Favor server components and Next.js SSR.
+  - Use only for Web API access in small leaf components.
+  - Avoid for data fetching or global state.
+
+Follow the **Next.js documentation** for Data Fetching, Rendering, and Routing. ̑

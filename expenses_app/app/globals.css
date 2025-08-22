@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #022c22; /* deep forest green */
+  --foreground: #ecfdf5; /* soft emerald */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  /* additional tokens for green SaaS theme */
+  --color-muted-foreground: #a7f3d0; /* emerald-200 */
+  --color-border: #064e3b; /* emerald-800 */
+  --color-panel: #04352c; /* deep panel */
+  --color-card: #052e24; /* card surface */
+  --color-accent: #059669; /* emerald-600 */
+  --color-accent-foreground: #ecfdf5; /* accent text */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #022c22; /* deep forest green */
+    --foreground: #ecfdf5; /* soft emerald */
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
